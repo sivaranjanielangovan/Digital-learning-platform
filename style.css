@@ -1,0 +1,294 @@
+/* General Styling */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f7fc;
+    color:#333;
+    line-height:1.6;
+}
+
+/* Header */
+
+header{
+    background:#0d6efd;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+header h1{
+    margin-bottom:15px;
+    font-size:32px;
+}
+
+/* Navigation */
+
+nav{
+    margin-top:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+nav button{
+    margin-left:20px;
+    padding:10px 20px;
+    border:none;
+    border-radius:5px;
+    background:orange;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+nav button:hover{
+    background:#ff8800;
+}
+
+/* Hero Section */
+
+.hero{
+    background:linear-gradient(to right,#0d6efd,#4facfe);
+    color:white;
+    text-align:center;
+    padding:80px 30px;
+}
+
+.hero h1{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.hero h3{
+    font-size:26px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    width:80%;
+    margin:auto;
+    font-size:18px;
+    margin-bottom:30px;
+}
+
+.hero button{
+    background:white;
+    color:#0d6efd;
+    padding:15px 35px;
+    border:none;
+    border-radius:30px;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.hero button:hover{
+    background:#ffd54f;
+    color:black;
+}
+
+/* About Section */
+
+.about{
+    padding:60px 50px;
+    background:white;
+    text-align:center;
+}
+
+.about h2{
+    color:#0d6efd;
+    margin-bottom:20px;
+    font-size:32px;
+}
+
+.about p{
+    width:85%;
+    margin:auto;
+    font-size:18px;
+    text-align:justify;
+}
+
+/* Features */
+
+.features{
+    background:#eef4ff;
+    padding:60px;
+    text-align:center;
+}
+
+.features h2{
+    color:#0d6efd;
+    margin-bottom:40px;
+    font-size:32px;
+}
+
+.card{
+    display:inline-block;
+    width:280px;
+    background:white;
+    margin:15px;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.2);
+    vertical-align:top;
+}
+
+.card h3{
+    color:#0d6efd;
+    margin-bottom:15px;
+}
+
+.card p{
+    font-size:16px;
+}
+
+/* Objectives */
+
+.objectives{
+    background:white;
+    padding:60px;
+}
+
+.objectives h2{
+    text-align:center;
+    color:#0d6efd;
+    margin-bottom:30px;
+}
+
+.objectives ul{
+    width:80%;
+    margin:auto;
+    font-size:18px;
+}
+
+.objectives li{
+    margin-bottom:15px;
+}
+
+/* Contact */
+
+.contact{
+    background:#eef4ff;
+    padding:60px;
+    text-align:center;
+}
+
+.contact h2{
+    color:#0d6efd;
+    margin-bottom:25px;
+}
+
+.contact p{
+    font-size:18px;
+    margin:10px;
+}
+
+/* Footer */
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:25px;
+    font-size:16px;
+}
+
+/* Responsive Design */
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:30px;
+}
+
+.hero h3{
+    font-size:20px;
+}
+
+.hero p{
+    width:95%;
+}
+
+.about p{
+    width:95%;
+}
+
+.card{
+    width:90%;
+}
+
+nav a{
+    display:block;
+    margin:10px 0;
+}
+
+nav button{
+    margin-top:10px;
+}
+
+}
+/* Existing CSS */
+
+/* Footer */
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:25px;
+    font-size:16px;
+}
+
+/* Responsive Design */
+
+@media(max-width:768px){
+
+...
+}
+
+/* Paste the new Login CSS here */
+
+form{
+    width:400px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+form input{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:16px;
+}
+
+form button{
+    margin-top:10px;
+    width:48%;
+}
+
+@media(max-width:768px){
+
+form{
+    width:90%;
+}
+
+}
